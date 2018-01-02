@@ -1,0 +1,3 @@
+### Flash Animation High-resolution Remake Plan
+
+![Flash Animation High-resolution Remake Plan](https://camo.githubusercontent.com/f0efb9185de767500ce2344ece17da881f6cf7f9/68747470733a2f2f7777772e6c65696a696d752e636f6d2f7573722f75706c6f6164732f323031382f30312f313939373431353237322e706e67)
